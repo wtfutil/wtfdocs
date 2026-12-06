@@ -12,6 +12,8 @@ All open code review requests assigned to you.
 
 All open pull requests created by you.
 
+Pull requests in both sections show their review status (approved, changes requested, review required, or commented) and are labelled `DRAFT` while they are drafts. Both indicators are on by default and can be turned off with `showReviewStatus` and `showDraftStatus`.
+
 #### Custom Queries
 
 Create filters to manage PRs and issues however you like.
@@ -38,6 +40,9 @@ github:
     - "wtfutil/wtf"
     - "wtfutil/docs"
     - "umbrella-corp/wesker-api"
+  reviewIcons: "emoji"
+  showDraftStatus: true
+  showReviewStatus: true
   uploadURL: ""
   username: "wtfutil"
 ```
@@ -72,11 +77,23 @@ github:
             {% include "attributes/custom.md" %}
         {% endwith %}
 
+        {% with name="reviewIcons", desc="<code>Optional</code> The icon set used for review status. <code>text</code> uses single-width symbols for terminals with poor emoji support. Default: <code>emoji</code>.", value="<code>emoji</code>, <code>text</code>" %}
+            {% include "attributes/custom.md" %}
+        {% endwith %}
+
+        {% with name="showDraftStatus", desc="<code>Optional</code> Whether or not to label draft pull requests with <code>DRAFT</code> between the number and the title. Default: <code>true</code>.", value="<code>true</code>, <code>false</code>" %}
+            {% include "attributes/custom.md" %}
+        {% endwith %}
+
         {% with name="showMyPullRequests", desc="<code>Optional</code> Whether or not to display the 'My Pull Requests' section. Default: <code>true</code>.", value="<code>true</code>, <code>false</code>" %}
             {% include "attributes/custom.md" %}
         {% endwith %}
 
         {% with name="showOpenReviewRequests", desc="<code>Optional_</code> Whether or not to display the 'Open Review Requests' section. Default: <code>true</code>.", value="<code>true</code>, <code>false</code>" %}
+            {% include "attributes/custom.md" %}
+        {% endwith %}
+
+        {% with name="showReviewStatus", desc="<code>Optional</code> Whether or not to show each pull request's review status: approved, changes requested, review required, or commented. Default: <code>true</code>.", value="<code>true</code>, <code>false</code>" %}
             {% include "attributes/custom.md" %}
         {% endwith %}
 
