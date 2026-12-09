@@ -62,8 +62,14 @@ taskade:
     {% set h="Show the previous project" %}
     {% include "keyboard/h.md" %}
 
-    {% include "keyboard/j.md" %}
-    {% include "keyboard/k.md" %}
+    <tr>
+        <td><code>j</code></td>
+        <td>Select the previous item in the list</td>
+    </tr>
+    <tr>
+        <td><code>k</code></td>
+        <td>Select the next item in the list</td>
+    </tr>
 
     {% set l="Show the next project" %}
     {% include "keyboard/l.md" %}
