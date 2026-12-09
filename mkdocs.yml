@@ -136,6 +136,7 @@ nav:
       - Finnhub:            modules/stocks/finnhub.md
       - Yahoo Finance:      modules/stocks/yfinance.md
     - Subreddit:            modules/subreddit.md
+    - Taskade:              modules/taskade.md
     - Textfile:             modules/textfile.md
     - Todo:                 modules/todo.md
     - Todoist:              modules/todoist.md
